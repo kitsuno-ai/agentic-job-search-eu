@@ -1,0 +1,32 @@
+name: The Jobs API
+slug: the-jobs-api
+url: https://thejobsapi.com/
+
+countries: [US, CA, GB, AU, DE]
+languages: [en, de, fr]
+focus: aggregator
+
+access_type: api
+api_docs_url: https://thejobsapi.com/docs/jobs
+requires_auth: true
+auth_type: api_key
+terms_url: https://thejobsapi.com/terms
+
+kitsuno_status: wishlist
+license_posture: restricted
+
+rate_limits: |
+  Requests and returned jobs count separately. The 14-day trial includes
+  10,000 requests and 10,000 jobs shared across the five countries.
+
+notes: |
+  Germany is the EU market. Set country=DE explicitly because searches
+  default to the US. Use region=BY for Bavaria, for example. Query the UK
+  separately with country=GB. Follow next_cursor with the same filters
+  and request description=text to include the text used for matching.
+  The keyless /v1/demo/jobs sample is US-only. It can exercise pagination
+  but cannot be used to estimate German coverage.
+  Keep the original posting URL when displaying jobs. The terms allow
+  in-product matching but prohibit redistributing a standalone feed.
+
+last_verified: 2026-12-24
